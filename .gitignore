@@ -1,0 +1,10 @@
+/build/
+/test/out/
+*.o
+*.bin
+*.img
+*.log
+__pycache__/
+*.pyc
+include/buildid.h
+.DS_Store
