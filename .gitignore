@@ -2,6 +2,8 @@
 /test/out/
 *.o
 *.bin
+*.ucode
+*.pnvm
 *.img
 *.log
 __pycache__/
